@@ -1,0 +1,36 @@
+#class{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background-color: rgb(228, 235, 235);
+    color: blue;
+    padding: 30px;
+    border-radius:10px ;
+    border: solid white;
+    width: 1460px;
+    margin-top: -175px;
+    height: 75px;
+}
+
+
+.h3{
+    color: black;
+}
+
+#Login{
+    height: 40px;
+    width: 120px;
+    background-color: white;
+    color: black;
+    padding: 5px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+    margin-left: 100px
+}
+
+#Login:hover {
+    background-color: black;
+    color: white;
+
+}
